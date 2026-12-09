@@ -41,8 +41,6 @@
 | Lucy | 3 |
 | Raven | 2 |
 
-본 문제는 Kaggle의 "Austin Animal Center Shelter Intakes and Outcomes"에서 제공하는 데이터를 사용하였으며 ODbL 의 적용을 받습니다.
-
 ## 풀이
 
 ```sql

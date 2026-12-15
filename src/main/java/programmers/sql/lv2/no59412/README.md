@@ -48,7 +48,6 @@ ORDER BY HOUR;
 - `EXTRACT(추출 단위 FROM 날짜·시간 값)`: 날짜·시간 데이터에서 연도, 월, 일, 시간 등의 특정 부분을 추출하는 표준 SQL 함수. 숫자 값을 반환하므로 `BETWEEN` 조건에서도 문자열 `'9'`, `'19'`가 아닌 숫자 `9`, `19`를 사용하는 것이 적절
     - 괄호 안에 들어가는 값
         1. 추출 단위
-
             | 추출 단위 | 의미 | 예시 |
             |---|---|---|
             | `YEAR` | 연도 | `EXTRACT(YEAR FROM DATETIME)` |
@@ -58,7 +57,6 @@ ORDER BY HOUR;
             | `MINUTE` | 분 | `EXTRACT(MINUTE FROM DATETIME)` |
             | `SECOND` | 초 | `EXTRACT(SECOND FROM DATETIME)` |
         2. 날짜·시간 값
-
             | 구분 | 설명 | 예시 |
             |------|------|------|
             | 컬럼명 | 날짜·시간 정보를 가진 컬럼 | `DATETIME` |
